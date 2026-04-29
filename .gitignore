@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+QLearning_Assignment_files/
+QLearning_Assignment.md
+QLearning_Assignment.py
+output.txt
+*.png
